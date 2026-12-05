@@ -69,8 +69,8 @@ if(isDEV) {
 
 const handlebarsPlugin = handlebars({
   context: {
-    title: 'OwpenGram Web',
-    description: 'OwpenGram is a self-hosted messaging app.'
+    title: 'XeoGram',
+    description: 'XeoGram — modern messaging on infrastructure you control.'
   }
 });
 
