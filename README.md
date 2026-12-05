@@ -2,11 +2,11 @@
   <img src="media/readme/owpengram_splash.png" alt="OwpenGram" width="440">
 </p>
 
-# 🌐 OwpenGram for Web
+# 🌐 XeoGram Web
 
-**One familiar app. Any server you trust.**
+**XeoGram — your conversations, your server.**
 
-OwpenGram for Web is the browser client of the OwpenGram project: a fast,
+XeoGram Web is the browser client of the OwpenGram project: a fast,
 familiar messenger that talks to a server you run yourself. Nothing to install
 for the people who use it — they open the address of your server and sign in.
 Private by design, comfortable to use, and free from lock-in.
