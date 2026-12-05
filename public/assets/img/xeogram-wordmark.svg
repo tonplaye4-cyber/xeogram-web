@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" role="img" aria-labelledby="title">
+  <title id="title">XeoGram</title>
+  <defs>
+    <linearGradient id="x" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#9b7bff"/>
+      <stop offset="1" stop-color="#35d9ff"/>
+    </linearGradient>
+  </defs>
+  <text x="12" y="88" font-family="Inter, Arial, sans-serif" font-size="88" font-weight="800" letter-spacing="-5" fill="#f7f5ff">XeoGram</text>
+  <path d="M15 104H206" stroke="url(#x)" stroke-width="5" stroke-linecap="round"/>
+</svg>
